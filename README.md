@@ -6,4 +6,4 @@ Code for master's thesis: Wind-Induced Response of a Balanced Cantilever Bridge 
 
 Author: Andreas Vik  Institution: NTNU, Department of Structural Engineering Year: 2026  
 
-Full code will be uploaded prior to thesis submission.
+Full code have been uploaded. Newest version called final_thesis_code. 
